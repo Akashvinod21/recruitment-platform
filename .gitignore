@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Backend environment
+backend/.env
+
+# Vite build output
+recruitment-frontend/dist/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
